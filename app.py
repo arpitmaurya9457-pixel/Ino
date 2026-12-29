@@ -6,7 +6,7 @@ import urllib.parse
 import urllib.request
 from flask import Flask, jsonify, redirect
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
+BOT_TOKEN = os.environ.get(9171224470:AAEUx5xjEumrFFcOC6XIRSjrf7c6RpkX2f0).strip()
 OWNER_ID = int(os.environ.get("OWNER_ID", "6655006101"))
 BASE_URL = os.environ.get("BASE_URL", "https://ino-7-bot-argo-wrapper-live.onrender.com").rstrip("/")
 
